@@ -1,2 +1,41 @@
 # TaskFlow
-REST API service for task management in teams
+
+TaskFlow — это backend-приложение для управления задачами и проектами, разработанное на Spring Boot.
+
+## Цели проекта
+
+- Практика коммерческой разработки на Java
+- Изучение Spring Boot
+- Работа с PostgreSQL
+- Освоение Docker
+- Построение REST API
+- Изучение архитектуры backend-приложений
+
+## Технологии
+
+- Java 21
+- Spring Boot
+- Spring Data JPA
+- PostgreSQL
+- Maven
+- Docker (в планах)
+
+## Статус проекта
+
+🚧 В разработке
+
+## Roadmap
+
+- [x] Создание проекта
+- [x] Подключение PostgreSQL
+- [ ] Проектирование модели данных
+- [ ] Реализация сущностей
+- [ ] REST API
+- [ ] Авторизация пользователей
+- [ ] Docker
+- [ ] Тесты
+- [ ] CI/CD
+
+## Запуск
+
+Будет добавлено позже.
